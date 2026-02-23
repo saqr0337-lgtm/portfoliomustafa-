@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>مواقيت الصلاة</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1 id="city-title">مواقيت الصلاة - القاهرة</h1>
+
+    <select id="city-select">
+        <option value="Cairo" selected>القاهرة</option>
+        <option value="Alexandria">الإسكندرية</option>
+        <option value="Giza">الجيزة</option>
+        <option value="Dakahlia">الدقهلية</option>
+        <option value="Luxor">الأقصر</option>
+        <option value="Aswan">أسوان</option>
+    </select>
+
+    <div id="current-date" class="date"></div>
+
+    <table>
+        <tr>
+            <th>الوقت</th>
+            <th>الصلاة</th>
+        </tr>
+
+        <tr>
+            <td id="Fajr">--:--</td>
+            <td>الفجر</td>
+        </tr>
+
+        <tr>
+            <td id="Sunrise">--:--</td>
+            <td>الشروق</td>
+        </tr>
+
+        <tr>
+            <td id="Dhuhr">--:--</td>
+            <td>الظهر</td>
+        </tr>
+
+        <tr>
+            <td id="Asr">--:--</td>
+            <td>العصر</td>
+        </tr>
+
+        <tr>
+            <td id="Maghrib">--:--</td>
+            <td>المغرب</td>
+        </tr>
+
+        <tr>
+            <td id="Isha">--:--</td>
+            <td>العشاء</td>
+        </tr>
+    </table>
+
+    <script src="main.js"></script>
+
+</body>
+</html>
